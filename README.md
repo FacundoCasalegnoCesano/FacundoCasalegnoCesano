@@ -70,7 +70,7 @@ Full Stack Developer | Systems Analysis Student 🇦🇷
 
 ## 🚀 Projects
 
-- [Instituto Superior de Formación Docente N.º 9133 Intranet](https://github.com/FacundoCasalegnoCesano/PP-II-Intranet-Instituto-Superior-de-Formacion-Docente-N9133) — Web intranet developed as part of my professional practice.
+- **Instituto Superior de Formación Docente N.º 9133 Intranet** — Web intranet developed as part of my professional practice. Deployed to production and in active use.
 
 ────────────────────────────────
 
