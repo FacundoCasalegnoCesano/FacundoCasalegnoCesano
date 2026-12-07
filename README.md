@@ -68,9 +68,15 @@ Full Stack Developer | Systems Analysis Student 🇦🇷
 ────────────────────────────────
 
 
+## 🚀 Projects
+
+- [Instituto Superior de Formación Docente N.º 9133 Intranet](https://github.com/FacundoCasalegnoCesano/PP-II-Intranet-Instituto-Superior-de-Formacion-Docente-N9133) — Web intranet developed as part of my professional practice.
+
+────────────────────────────────
+
 📫 Contact
 
-<a href="www.linkedin.com/in/facundo-casalegno-cesano-2b03053b7" target="_blank">
+<a href="https://www.linkedin.com/in/facundo-casalegno-cesano-2b03053b7" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a> 
   <a href="mailto:facucasalegno@gmail.com">
